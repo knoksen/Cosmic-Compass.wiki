@@ -3,10 +3,8 @@ Welcome to the Cosmic-Compass Wiki!
 Your Portal to Infinite Realities
 Chart a course through the multiverse and witness the wonders that lie beyond.
 
-About Cosmic-Compass
 Cosmic-Compass is a visionary project aimed at exploring and navigating the infinite possibilities of the multiverse. Our mission is to provide a tool that opens new windows into alternate realities, each with its own unique wonders and challenges.
 
-Getting Started
 To begin your journey:
 
 Clone the Repository:
